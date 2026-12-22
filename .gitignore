@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Node / Build Outputs
+node_modules/
+dist/
+web_build/
+www/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Android / Gradle Build Artifacts
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+
+# Temporary Browser Test Profiles & Scratch Artifacts
+.tmp_browser_profile*
+scratch/
+
+# OS Files
+.DS_Store
+Thumbs.db

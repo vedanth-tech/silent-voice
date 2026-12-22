@@ -1,0 +1,14 @@
+# Keep Vercel uploads lean and prevent local secrets/artifacts from uploading
+.env
+.env.local
+.env.*.local
+android/
+www/
+dataset/
+scratch/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.tmp_browser_profile*
+node_modules/

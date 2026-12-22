@@ -1,0 +1,25 @@
+{
+  "name": "silentvoice",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build_mobile.js",
+    "build:mobile": "node scripts/build_mobile.js",
+    "prepare:web": "node scripts/prepare_web.js",
+    "build:web": "node scripts/build_web.js",
+    "dev:vite": "node scripts/prepare_web.js && vite",
+    "build:vite": "node scripts/prepare_web.js && vite build",
+    "preview:vite": "vite preview",
+    "test:js": "node scripts/test_js_modules.mjs && node scripts/test_hand_and_face.mjs && node scripts/test_advanced_system.mjs && node scripts/test_sign_stability.mjs"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^8.5.1",
+    "@capacitor/cli": "^8.5.1",
+    "@capacitor/core": "^8.5.1",
+    "firebase": "^12.19.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.5"
+  }
+}
